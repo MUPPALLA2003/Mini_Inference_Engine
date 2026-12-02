@@ -1,0 +1,11 @@
+torch>=2.1
+numpy>=1.23
+einops>=0.7
+pyyaml>=6.0
+tqdm>=4.66
+matplotlib>=3.8
+wandb==0.17.7
+torch==2.8.0
+transformers==4.56.1
+huggingface_hub==0.34.4
+safetensors==0.6.2
